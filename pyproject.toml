@@ -20,7 +20,6 @@ minimum-version = "build-system.requires"
 cmake.version = ">=4.4"
 cmake.build-type = "Release"
 wheel.py-api = ""
-wheel.packages = ["python/cugpt"]
 build.verbose = true
 
 [tool.scikit-build.cmake.define]

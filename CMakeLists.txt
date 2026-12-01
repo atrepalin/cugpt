@@ -154,6 +154,14 @@ install(
     RUNTIME DESTINATION cugpt
 )
 
+install(
+    DIRECTORY "${CMAKE_CURRENT_SOURCE_DIR}/python/cugpt/"
+    DESTINATION cugpt
+    FILES_MATCHING
+    PATTERN "*.py"
+    PATTERN "*.pyi"
+)
+
 # ---------------------------------------------------------
 # Tests
 # ---------------------------------------------------------
