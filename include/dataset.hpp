@@ -40,7 +40,8 @@ public:
     };
 
     MathDataset(std::vector<std::string> operations);
-    static MathDataset generate(const Config &config = {});
+    static MathDataset generate(const Config &config);
+    static MathDataset generate();
 
     const Tokenizer &tokenizer() const noexcept override { return tokenizer_; }
     std::size_t sequenceLength() const noexcept override { return sequence_length_; }

@@ -321,3 +321,4 @@ CMakeUserPresets.json
 *.csv
 
 *.whl
+cugpt*

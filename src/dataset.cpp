@@ -588,6 +588,11 @@ MathDataset MathDataset::generate(const Config &config)
     return dataset;
 }
 
+MathDataset MathDataset::generate()
+{
+    return generate(Config{});
+}
+
 std::vector<int32_t> MathDataset::makeBatchX(bool validation, std::size_t start, std::size_t count) const
 {
     const auto &source = validation ? val_x_ : train_x_;

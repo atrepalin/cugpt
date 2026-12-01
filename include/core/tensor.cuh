@@ -13,6 +13,8 @@ namespace cugpt::core
 {
     using Shape = std::vector<size_t>;
 
+    std::size_t checkedNumel(const Shape &shape);
+
     template <typename T>
     class AbstractTensor
     {
@@ -104,8 +106,6 @@ namespace cugpt::core
         explicit IntTensor(const Shape &shape) : AbstractTensor<int32_t>(shape) {}
         IntTensor(std::initializer_list<size_t> shape) : AbstractTensor<int32_t>(shape) {}
     };
-
-    std::size_t checkedNumel(const Shape &shape);
 
     template <typename T>
     void expectSameNumel(const AbstractTensor<T> &a, const AbstractTensor<T> &b, const char *message);
